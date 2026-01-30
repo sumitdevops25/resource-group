@@ -9,5 +9,5 @@ terraform {
 
 provider "azurerm" {
     features {}
-    subscription_id = "98473d5b-c639-404e-9bf2-91559fe65ff8"
+    subscription_id = "bd900bb0-0d35-40ba-966f-95043dbcdd3c"
 }
