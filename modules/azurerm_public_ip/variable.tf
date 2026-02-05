@@ -1,1 +1,0 @@
-variable "ip_config"{}
