@@ -1,1 +1,1 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"rg","Source":"../../modules/azurerm_resource_group","Dir":"../../modules/azurerm_resource_group"}]}
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"rg","Source":"../../modules/azurerm_resource_group","Dir":"../../modules/azurerm_resource_group"},{"Key":"vnet","Source":"../../modules/azurerm_vnet","Dir":"../../modules/azurerm_vnet"}]}
